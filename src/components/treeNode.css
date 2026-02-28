@@ -1,0 +1,36 @@
+.tree-node {
+  margin-left: 20px;
+  margin-top: 10px; 
+}
+
+.tree-item {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  font-size: 24px; 
+  cursor: pointer;
+  user-select: none;
+}
+
+.tree-item.file {
+  color: #ccc;
+}
+
+.tree-item.folder {
+  color: #aa4649 
+}
+
+
+
+
+.tree-item:hover {
+  opacity: 0.8;
+}
+
+.icon {
+  font-size: 24px; 
+}
+
+.children {
+  margin-left: 20px;
+}
